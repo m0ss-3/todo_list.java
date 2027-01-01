@@ -9,7 +9,7 @@ public class TestToDoList {
         // instantiation of ToDoList object
         ToDoList toDoList = new ToDoList();
 
-        // open the user's list menu to begin the program from there
+        // open the user's list menu to begin the program from here
         toDoList.menu();
     }
 }
