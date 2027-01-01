@@ -1,23 +1,24 @@
-# Java To-Do List
+# java to-do list
 
-A command-line To-Do List application written in Java that lets users add, view, and delete tasks with persistent file storage.
+a command-line to-do list application written in java that lets users add, view, and delete tasks with persistent file storage.
 
-## Features
-- **Add tasks** with descriptions and priority levels (`Low`, `Medium`, `High`)
-- **Duplicate detection** to prevent adding the same task twice in the current session
-- **View list** of saved tasks loaded from `MyToDoList.txt`
-- **Delete tasks** by their list number and automatically update the file
-- **Persistent storage** using a local `MyToDoList.txt` file
+## features
+- **add tasks** with descriptions and priority levels (`low`, `medium`, `high`)
+- **duplicate detection** to prevent adding the same task twice in the current session
+- **view list** of saved tasks loaded from `mytodolist.txt`
+- **delete tasks** by their list number and automatically update the file
+- **persistent storage** using a local `mytodolist.txt` file
 
-## Files
-- `TestToDoList.java` — Driver class containing the `main` method that launches the menu
-- `ToDoList.java` — Core class handling menu navigation, task management, and file I/O
+## files
+- `testtodolist.java` — driver class containing the `main` method that launches the menu
+- `todolist.java` — core class handling menu navigation, task management, and file i/o
 
-## Requirements
-- Java Development Kit (JDK) installed (`java` and `javac` available in your terminal)
+## requirements
+- java development kit (jdk) installed (`java` and `javac` available in your terminal)
 
-## How to Run
-1. Clone this repository:
+## how to run
+1. clone this repository:
    ```bash
    git clone [https://github.com/m0ss-3/](https://github.com/m0ss-3/)<your-repo-name>.git
    cd <your-repo-name>
+   ```
