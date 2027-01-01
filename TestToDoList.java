@@ -1,6 +1,6 @@
 /*
     - TestToDoList.java
-    a driver program to utilize user client's to do list
+    a driver program that utilize user's client to-do list
 */
 
 public class TestToDoList {
