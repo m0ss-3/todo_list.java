@@ -1,6 +1,5 @@
 /*
     - ToDoList.java
-
     The parent class file containing methods, instances,
     and all else needed to make up the skeleton of the class.
 */
